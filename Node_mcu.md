@@ -22,5 +22,5 @@ Voltar ao menu Ferramentas->Placas:xxx e seleccionar "NodeMCU 1.0 (ESP12E Module
 
 Começar a criar código, ou experimentar com exemplos incluídos....
 
-
+https://nodemcu.readthedocs.io/en/master/
 
