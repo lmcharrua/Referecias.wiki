@@ -5,4 +5,4 @@ Welcome to the Referecias wiki!
 * Raspberry Pi
 
 IDE's
-* VSCODE Enable Intelisense [Link How to](https://cuneyt.aliustaoglu.biz/en/enabling-arduino-intellisense-with-visual-studio-code/)
+* VSCODE Enable Intelisense [How to](https://cuneyt.aliustaoglu.biz/en/enabling-arduino-intellisense-with-visual-studio-code/)
