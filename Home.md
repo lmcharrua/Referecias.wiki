@@ -1,7 +1,7 @@
 Welcome to the Referecias wiki!
 
-* [Arduino](arduino)
-* [Node MCU V3 (ESP8266)](Node_mcu)
+* [Arduino](arduino) [Link](https://www.arduino.cc/en/products/compare)
+* [Node MCU V3 (ESP8266)](Node_mcu) [Link](https://docs.zerynth.com/latest/official/board.zerynth.nodemcu3/docs/index.html)
 * Raspberry Pi
 
 
